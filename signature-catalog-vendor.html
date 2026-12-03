@@ -23,7 +23,7 @@
 <style>
 /* Layout: wholesale lookbook — sticky shop bar (type tabs + filters) over a 4-up photo grid; detail and order open as side sheets. 8px grid, 1240px container. */
 :root{
-  --ink:#171511;--ivory:#faf6ee;--paper:#f2ece1;--photo:#eee8de;--line:#ddd3c3;--muted:#6b6358;--gold:#8a6a2e;--gold-ink:#c9a86a;--sale:#8f2f22;
+  --ink:#171511;--ivory:#faf6ee;--paper:#f2ece1;--photo:#eee8de;--line:#ddd3c3;--muted:#6b6358;--gold:#8a6a2e;--gold-ink:#c9a86a;--wine:#5c1d28;--sale:#8f2f22;
   --sans:Cabin,"Gill Sans","Gill Sans MT","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   --serif:"Cormorant Garamond",Didot,"Times New Roman",serif;
   --wrap:1240px;--g:24px;--head:64px;
@@ -66,8 +66,9 @@ button{cursor:pointer}
 .lead h1{margin:8px 0 0;font:500 clamp(36px,4.6vw,60px)/1 var(--sans);letter-spacing:-.01em;text-wrap:balance}
 .lead h1 em{font:italic 500 1.08em/1 var(--serif);color:var(--gold)}
 .lead p{margin:12px 0 0;max-width:56ch;color:var(--muted)}
-.salelink{display:grid;grid-template-columns:48px auto;gap:12px;align-items:center;text-decoration:none;background:var(--ink);color:var(--ivory);padding:8px 16px 8px 8px}
+.salelink{display:grid;grid-template-columns:48px auto;gap:12px;align-items:center;text-decoration:none;background:var(--wine);color:var(--ivory);padding:8px 16px 8px 8px}
 .salelink img{width:48px;height:64px;object-fit:cover}
+#eyebrow{color:var(--wine)}
 .salelink small{display:block;font:600 10px/1.2 var(--sans);letter-spacing:.16em;color:var(--gold-ink)}
 .salelink b{display:block;margin-top:4px;font:500 15px/1.2 var(--sans);letter-spacing:.04em}
 .salelink em{font:italic 500 20px/1 var(--serif);color:var(--gold-ink)}
@@ -335,7 +336,7 @@ html[lang=ko] .lab,html[lang=ko] .types button,html[lang=ko] .tbtn,html[lang=ko]
 <main>
   <section class="wrap lead" aria-labelledby="pageTitle">
     <div>
-      <p class="lab" id="eyebrow">Wholesale catalog · 54 styles</p>
+      <p class="lab" id="eyebrow">December 2026 · 62 styles</p>
       <h1 id="pageTitle"><span data-i="title1">The Collection</span> <em data-i="title2">for your shelves.</em></h1>
       <p data-i="intro">Every Signature style and color in one place. Browse freely; approved vendors log in to see wholesale prices and send an order request.</p>
     </div>
@@ -422,7 +423,7 @@ const ss={get:k=>{try{return sessionStorage.getItem(k)}catch{return null}},set:(
 const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
 
 const T={
- en:{filterBtn:'Filter',bigView:'Large photos',callLab:'Call',textLab:'Text',navHome:'HOME',navCatalog:'CATALOG',navSale:'SALE',order:'ORDER',loginA:'VENDOR ',loginB:'LOGIN',logout:'LOG OUT',eyebrow:n=>`Wholesale catalog · ${n} styles`,title1:'The Collection',title2:'for your shelves.',intro:'Every Signature style and color in one place. Browse freely; approved vendors log in to see wholesale prices and send an order request.',saleTag:'VENDOR SALE · HD LACE',saleNow:'now $15',searchLabel:'Search styles or colors',search:'Search style or color',length:'Length',short:'Short',medium:'Shoulder',long:'Long',texture:'Texture',straight:'Straight',wave:'Wave',curl:'Curl',sortBy:'Sort',sorts:['Featured','Newest','Name A–Z','Price: low to high','Price: high to low'],clear:'Clear filters',
+ en:{filterBtn:'Filter',bigView:'Large photos',callLab:'Call',textLab:'Text',navHome:'HOME',navCatalog:'CATALOG',navSale:'SALE',order:'ORDER',loginA:'VENDOR ',loginB:'LOGIN',logout:'LOG OUT',eyebrow:n=>`December 2026 · ${n} styles`,title1:'The Collection',title2:'for your shelves.',intro:'Every Signature style and color in one place. Browse freely; approved vendors log in to see wholesale prices and send an order request.',saleTag:'VENDOR SALE · HD LACE',saleNow:'now $15',searchLabel:'Search styles or colors',search:'Search style or color',length:'Length',short:'Short',medium:'Shoulder',long:'Long',texture:'Texture',straight:'Straight',wave:'Wave',curl:'Curl',sortBy:'Sort',sorts:['Featured','Newest','Name A–Z','Price: low to high','Price: high to low'],clear:'Clear filters',
   types:{ALL:'All styles',LACE_FRONT:'Lace front',EVERYDAY:'Everyday wigs',HALF_WIG:'Half wigs',PONYTAIL:'Ponytails',CROCHET:'Crochet & add-on'},
   result:(n,t)=>`<b>${n}</b> ${n===1?'style':'styles'} · ${t}`,emptyT:'No styles match these filters.',emptyP:'Try a different length or texture, or clear the filters.',
   lens:{SHORT:'Short',MEDIUM:'Shoulder length',LONG:'Long'},texs:{STRAIGHT:'Straight',WAVE:'Wave',CURL:'Curl'},
@@ -431,7 +432,7 @@ const T={
   ordEyebrow:'Order request',ordTitle:'Your order',ordNote:'No payment is taken online. We confirm stock, colors, shipping and the final total by email before processing.',subtotal:'PRODUCT SUBTOTAL',fStore:'Store / business name *',fBuyer:'Buyer name *',fEmail:'Email *',fPhone:'Phone *',fAddr:'Shipping / delivery address *',fNotes:'Order notes',send:'SEND ORDER REQUEST',sending:'SENDING…',copy:'COPY ORDER',ordContact:'Questions? Text',call:'Call',emptyCart:'Your order is empty. Open any style, pick a color and quantity, then add it here.',remove:'Remove',unit:'Unit',tbc:'price to confirm',
   needItems:'Add at least one style before sending.',needFields:'Fill in the fields marked with *.',sent:`Order request sent to ${ORDER_EMAIL}. We will email you a confirmation after we review it.`,sendFail:`The order could not be sent. Use COPY ORDER and email ${ORDER_EMAIL}.`,copied:'Order copied. Paste it into an email or text.',copyFail:`Could not copy. Please email ${ORDER_EMAIL}.`,
   gateT1:'Vendor',gateT2:'price access',gateNote:'Enter your business details and vendor access code to see wholesale prices and send orders.',gBiz:'Business name',gEmail:'Business email',gCode:'Access code',gSubmit:'VIEW VENDOR PRICES',gRequest:'New store? Request vendor access',gNeed:'Enter your business name and email.',gBad:'That access code is not valid. Contact Signature Collection for your code.',welcome:'Vendor prices are now visible.'},
- ko:{filterBtn:'필터',bigView:'사진 크게',callLab:'전화',textLab:'문자',navHome:'홈',navCatalog:'카탈로그',navSale:'세일',order:'주문',loginA:'거래처 ',loginB:'로그인',logout:'로그아웃',eyebrow:n=>`도매 카탈로그 · ${n}개 스타일`,title1:'시그니처 컬렉션',title2:'매장에 걸 모든 스타일.',intro:'시그니처의 모든 스타일과 색상을 한곳에서 보세요. 누구나 둘러볼 수 있고, 승인된 거래처는 로그인하면 도매가 확인과 주문 요청이 가능합니다.',saleTag:'거래처 세일 · HD 레이스',saleNow:'지금 $15',searchLabel:'스타일 또는 색상 검색',search:'스타일명 또는 색상 검색',length:'기장',short:'숏',medium:'어깨',long:'롱',texture:'텍스처',straight:'스트레이트',wave:'웨이브',curl:'컬',sortBy:'정렬',sorts:['추천순','신상품순','이름순','가격 낮은순','가격 높은순'],clear:'필터 초기화',
+ ko:{filterBtn:'필터',bigView:'사진 크게',callLab:'전화',textLab:'문자',navHome:'홈',navCatalog:'카탈로그',navSale:'세일',order:'주문',loginA:'거래처 ',loginB:'로그인',logout:'로그아웃',eyebrow:n=>`2026년 12월 · ${n}개 스타일`,title1:'시그니처 컬렉션',title2:'매장에 걸 모든 스타일.',intro:'시그니처의 모든 스타일과 색상을 한곳에서 보세요. 누구나 둘러볼 수 있고, 승인된 거래처는 로그인하면 도매가 확인과 주문 요청이 가능합니다.',saleTag:'거래처 세일 · HD 레이스',saleNow:'지금 $15',searchLabel:'스타일 또는 색상 검색',search:'스타일명 또는 색상 검색',length:'기장',short:'숏',medium:'어깨',long:'롱',texture:'텍스처',straight:'스트레이트',wave:'웨이브',curl:'컬',sortBy:'정렬',sorts:['추천순','신상품순','이름순','가격 낮은순','가격 높은순'],clear:'필터 초기화',
   types:{ALL:'전체',LACE_FRONT:'레이스 프런트',EVERYDAY:'데일리 가발',HALF_WIG:'하프 위그',PONYTAIL:'포니테일',CROCHET:'크로셰 · 붙임머리'},
   result:(n,t)=>`<b>${n}</b>개 스타일 · ${t}`,emptyT:'조건에 맞는 스타일이 없습니다.',emptyP:'기장이나 텍스처를 바꾸거나 필터를 초기화해 보세요.',
   lens:{SHORT:'숏',MEDIUM:'어깨 기장',LONG:'롱'},texs:{STRAIGHT:'스트레이트',WAVE:'웨이브',CURL:'컬'},
