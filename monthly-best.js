@@ -5,20 +5,20 @@
      img는 cards/ 폴더의 사진 파일명
    ============================================================ */
 const MONTHLY_BEST = {
-  month: { en: 'November 2026', ko: '2026년 11월' },
+  month: { en: 'December 2026', ko: '2026년 12월' },
   items: [
-    { name: 'WDS-4',  img: 'cards/58-wds-4-approved.jpg',  en: 'Extra-long spiral curl drawstring ponytail', ko: '엑스트라 롱 스파이럴 컬 포니테일' },
-    { name: 'ISABEL', img: 'cards/36-isabel-approved.jpg', en: 'Long layered body wave', ko: '롱 레이어드 바디 웨이브' },
-    { name: 'QUEEN',  img: 'cards/44-queen-approved.jpg',  en: 'Shoulder-length tight curl', ko: '어깨 기장 타이트 컬' },
-    { name: 'JANE',   img: 'cards/20-jane-approved.jpg',   en: 'Long silky straight', ko: '롱 실키 스트레이트' },
-    { name: 'LEMON',  img: 'cards/11-lemon-approved.jpg',  en: 'Short sleek pixie', ko: '숏 슬릭 픽시' }
+    { name: 'ROSE',            img: 'cards/10-rose-approved.jpg',            en: 'Long loose wave, 13x6 lace', ko: '롱 루즈 웨이브 · 13x6 레이스' },
+    { name: 'LONG SPIRIT 32"', img: 'cards/35-long-spirit-32in-approved.jpg', en: '32-inch silky straight, 13x6 lace', ko: '32인치 실키 스트레이트 · 13x6 레이스' },
+    { name: 'NEW FARRAH-1',    img: 'cards/13-new-farrah-1-approved.jpg',    en: 'Long soft curl, 13x4 lace', ko: '롱 소프트 컬 · 13x4 레이스' },
+    { name: 'BLACK',           img: 'cards/32-black-approved.jpg',           en: 'Long deep wave, 13x6 lace', ko: '롱 딥 웨이브 · 13x6 레이스' },
+    { name: 'N.SABRINA',       img: 'cards/37-n-sabrina-natural-v2.jpg',     en: 'Long loose wave, 13x4 lace', ko: '롱 루즈 웨이브 · 13x4 레이스' }
   ]
-};
+};;
 
 (function () {
   const T = {
-    en: { eyebrow: 'Monthly Best', title: 'This month’s picks', note: 'Five styles we are putting forward for your shelves this month.', view: 'VIEW', all: 'SEE ALL STYLES' },
-    ko: { eyebrow: '이달의 베스트', title: '이달의 추천 스타일', note: '이번 달 매장에 먼저 걸어보시길 권하는 다섯 가지 스타일입니다.', view: '보기', all: '전체 스타일 보기' }
+    en: { eyebrow: 'Monthly Best', title: 'This month’s picks', note: 'Five lace fronts for the holiday rush. 13x6 and 13x4 styles that move in any season.', view: 'VIEW', all: 'SEE ALL STYLES' },
+    ko: { eyebrow: '이달의 베스트', title: '이달의 추천 스타일', note: '연말 대목에 맞춘 레이스 프런트 다섯 가지. 계절 상관없이 잘 나가는 13x6·13x4 스타일입니다.', view: '보기', all: '전체 스타일 보기' }
   };
 
   const css = `
