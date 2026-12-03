@@ -34,6 +34,7 @@ const MONTHLY_BEST = {
   .mbest-item:first-child{grid-column:span 6;grid-row:span 2}
   .mbest-photo{position:relative;aspect-ratio:3/4;background:var(--photo,#eee8de);overflow:hidden}
   .mbest-item:first-child .mbest-photo{aspect-ratio:auto;height:calc(100% - 81px)}
+  .mbest-item:first-child .mbest-photo img{object-fit:contain;object-position:center bottom}
   .mbest-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .6s ease}
   .mbest-item:hover img{transform:scale(1.03)}
   .mbest-meta{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:baseline;margin-top:16px;padding-top:16px;border-top:1px solid var(--ink)}
