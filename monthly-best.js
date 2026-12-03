@@ -7,18 +7,18 @@
 const MONTHLY_BEST = {
   month: { en: 'December 2026', ko: '2026년 12월' },
   items: [
-    { name: 'ROSE',            img: 'cards/10-rose-approved.jpg',            en: 'Long loose wave, 13x6 lace', ko: '롱 루즈 웨이브 · 13x6 레이스' },
-    { name: 'LONG SPIRIT 32"', img: 'cards/35-long-spirit-32in-approved.jpg', en: '32-inch silky straight, 13x6 lace', ko: '32인치 실키 스트레이트 · 13x6 레이스' },
-    { name: 'NEW FARRAH-1',    img: 'cards/13-new-farrah-1-approved.jpg',    en: 'Long soft curl, 13x4 lace', ko: '롱 소프트 컬 · 13x4 레이스' },
-    { name: 'BLACK',           img: 'cards/32-black-approved.jpg',           en: 'Long deep wave, 13x6 lace', ko: '롱 딥 웨이브 · 13x6 레이스' },
-    { name: 'N.SABRINA',       img: 'cards/37-n-sabrina-natural-v2.jpg',     en: 'Long loose wave, 13x4 lace', ko: '롱 루즈 웨이브 · 13x4 레이스' }
+    { name: 'ROSE',            img: 'cards/10-rose-approved.jpg',            en: 'Long loose wave, 13x6 lace. The lace front look leading online sales', ko: '롱 루즈 웨이브 · 13x6 레이스. 온라인 판매 1위 레이스 프런트와 같은 스타일' },
+    { name: 'LONG SPIRIT 26"', img: 'cards/41-long-spirit-26in-approved.jpg', en: '26-inch silky straight, glueless 13x6 lace', ko: '26인치 실키 스트레이트 · 글루리스 13x6 레이스' },
+    { name: 'NEW FARRAH-2',    img: 'cards/12-new-farrah-2-approved.jpg',    en: 'Long layered body wave, 13x4 lace', ko: '롱 레이어드 바디 웨이브 · 13x4 레이스' },
+    { name: 'TRACK',           img: 'cards/40-track-approved.jpg',           en: 'Long tight curl, glueless ear-to-ear lace', ko: '롱 타이트 컬 · 글루리스 귀 끝까지 레이스' },
+    { name: 'WHW-4',           img: 'cards/54-whw-4-approved.jpg',           en: 'Long spiral curl half wig. Half wigs are back this season', ko: '롱 스파이럴 컬 하프 위그. 이번 시즌 다시 뜨는 하프 위그' }
   ]
-};;
+};;;
 
 (function () {
   const T = {
-    en: { eyebrow: 'Monthly Best', title: 'This month’s picks', note: 'Five lace fronts for the holiday rush. 13x6 and 13x4 styles that move in any season.', view: 'VIEW', all: 'SEE ALL STYLES' },
-    ko: { eyebrow: '이달의 베스트', title: '이달의 추천 스타일', note: '연말 대목에 맞춘 레이스 프런트 다섯 가지. 계절 상관없이 잘 나가는 13x6·13x4 스타일입니다.', view: '보기', all: '전체 스타일 보기' }
+    en: { eyebrow: 'Monthly Best', title: 'This month’s picks', note: 'Matched to what is selling online this December: 13x6 body waves, long straight lace, 13x4 waves, glueless curls and half wigs.', view: 'VIEW', all: 'SEE ALL STYLES' },
+    ko: { eyebrow: '이달의 베스트', title: '이달의 추천 스타일', note: '12월 온라인 판매 흐름에 맞춰 골랐습니다: 13x6 바디 웨이브, 롱 스트레이트, 13x4 웨이브, 글루리스 컬, 하프 위그.', view: '보기', all: '전체 스타일 보기' }
   };
 
   const css = `
