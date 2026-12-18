@@ -315,15 +315,17 @@ html[lang=ko] .lab,html[lang=ko] .types button,html[lang=ko] .tbtn,html[lang=ko]
 @media (max-width:400px){.mark b{font-size:13px;letter-spacing:.08em}.mark small{letter-spacing:.22em}.tbtn{padding:0 10px}.langs button{min-width:44px;padding:0 8px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="site.css?v=20261218b">
 </head>
 <body>
 <header class="head">
   <div class="wrap">
     <a class="mark" href="index.html" aria-label="Signature Collection home"><img src="signature-emblem.png" alt="" width="22" height="40"><span><b>SIGNATURE</b><small>COLLECTION</small></span></a>
     <nav class="nav" aria-label="Main">
-      <a href="index.html" data-i="navHome">HOME</a>
-      <a href="signature-catalog-vendor.html" aria-current="page" data-i="navCatalog">CATALOG</a>
-      <a href="sale.html" data-i="navSale">SALE</a>
+      <a href="index.html" data-i="navHome">Home</a>
+      <a href="signature-catalog-vendor.html" aria-current="page" data-i="navCatalog">Catalog</a>
+      <a href="sale.html" data-i="navSale">Sale</a>
+ <a href="wholesale-wigs.html" data-i="navHow">How to order</a>
     </nav>
     <div class="tools">
       <button class="tbtn" id="orderBtn" type="button" aria-haspopup="dialog"><span data-i="order">ORDER</span><span class="count" id="orderCount">0</span></button>
@@ -423,7 +425,7 @@ const ss={get:k=>{try{return sessionStorage.getItem(k)}catch{return null}},set:(
 const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
 
 const T={
- en:{filterBtn:'Filter',bigView:'Large photos',callLab:'Call',textLab:'Text',navHome:'HOME',navCatalog:'CATALOG',navSale:'SALE',order:'ORDER',loginA:'VENDOR ',loginB:'LOGIN',logout:'LOG OUT',eyebrow:n=>`December 2026 · ${n} styles`,title1:'The Collection',title2:'for your shelves.',intro:'Every Signature style and color in one place. Browse freely; approved vendors log in to see wholesale prices and send an order request.',saleTag:'VENDOR SALE · HD LACE',saleNow:'now $15',searchLabel:'Search styles or colors',search:'Search style or color',length:'Length',short:'Short',medium:'Shoulder',long:'Long',texture:'Texture',straight:'Straight',wave:'Wave',curl:'Curl',sortBy:'Sort',sorts:['Featured','Newest','Name A–Z','Price: low to high','Price: high to low'],clear:'Clear filters',
+ en:{filterBtn:'Filter',bigView:'Large photos',callLab:'Call',textLab:'Text',navHome:'Home',navCatalog:'Catalog',navSale:'Sale',navHow:'How to order',order:'ORDER',loginA:'VENDOR ',loginB:'LOGIN',logout:'LOG OUT',eyebrow:n=>`December 2026 · ${n} styles`,title1:'The Collection',title2:'for your shelves.',intro:'Every Signature style and color in one place. Browse freely; approved vendors log in to see wholesale prices and send an order request.',saleTag:'VENDOR SALE · HD LACE',saleNow:'now $15',searchLabel:'Search styles or colors',search:'Search style or color',length:'Length',short:'Short',medium:'Shoulder',long:'Long',texture:'Texture',straight:'Straight',wave:'Wave',curl:'Curl',sortBy:'Sort',sorts:['Featured','Newest','Name A–Z','Price: low to high','Price: high to low'],clear:'Clear filters',
   types:{ALL:'All styles',LACE_FRONT:'Lace front',EVERYDAY:'Everyday wigs',HALF_WIG:'Half wigs',PONYTAIL:'Ponytails',CROCHET:'Crochet & add-on'},
   result:(n,t)=>`<b>${n}</b> ${n===1?'style':'styles'} · ${t}`,emptyT:'No styles match these filters.',emptyP:'Try a different length or texture, or clear the filters.',
   lens:{SHORT:'Short',MEDIUM:'Shoulder length',LONG:'Long'},texs:{STRAIGHT:'Straight',WAVE:'Wave',CURL:'Curl'},
@@ -432,7 +434,7 @@ const T={
   ordEyebrow:'Order request',ordTitle:'Your order',ordNote:'No payment is taken online. We confirm stock, colors, shipping and the final total by email before processing.',subtotal:'PRODUCT SUBTOTAL',fStore:'Store / business name *',fBuyer:'Buyer name *',fEmail:'Email *',fPhone:'Phone *',fAddr:'Shipping / delivery address *',fNotes:'Order notes',send:'SEND ORDER REQUEST',sending:'SENDING…',copy:'COPY ORDER',ordContact:'Questions? Text',call:'Call',emptyCart:'Your order is empty. Open any style, pick a color and quantity, then add it here.',remove:'Remove',unit:'Unit',tbc:'price to confirm',
   needItems:'Add at least one style before sending.',needFields:'Fill in the fields marked with *.',sent:`Order request sent to ${ORDER_EMAIL}. We will email you a confirmation after we review it.`,sendFail:`The order could not be sent. Use COPY ORDER and email ${ORDER_EMAIL}.`,copied:'Order copied. Paste it into an email or text.',copyFail:`Could not copy. Please email ${ORDER_EMAIL}.`,
   gateT1:'Vendor',gateT2:'price access',gateNote:'Enter your business details and vendor access code to see wholesale prices and send orders.',gBiz:'Business name',gEmail:'Business email',gCode:'Access code',gSubmit:'VIEW VENDOR PRICES',gRequest:'New store? Request vendor access',gNeed:'Enter your business name and email.',gBad:'That access code is not valid. Contact Signature Collection for your code.',welcome:'Vendor prices are now visible.'},
- ko:{filterBtn:'필터',bigView:'사진 크게',callLab:'전화',textLab:'문자',navHome:'홈',navCatalog:'카탈로그',navSale:'세일',order:'주문',loginA:'거래처 ',loginB:'로그인',logout:'로그아웃',eyebrow:n=>`2026년 12월 · ${n}개 스타일`,title1:'시그니처 컬렉션',title2:'매장에 걸 모든 스타일.',intro:'시그니처의 모든 스타일과 색상을 한곳에서 보세요. 누구나 둘러볼 수 있고, 승인된 거래처는 로그인하면 도매가 확인과 주문 요청이 가능합니다.',saleTag:'거래처 세일 · HD 레이스',saleNow:'지금 $15',searchLabel:'스타일 또는 색상 검색',search:'스타일명 또는 색상 검색',length:'기장',short:'숏',medium:'어깨',long:'롱',texture:'텍스처',straight:'스트레이트',wave:'웨이브',curl:'컬',sortBy:'정렬',sorts:['추천순','신상품순','이름순','가격 낮은순','가격 높은순'],clear:'필터 초기화',
+ ko:{filterBtn:'필터',bigView:'사진 크게',callLab:'전화',textLab:'문자',navHome:'홈',navCatalog:'카탈로그',navSale:'세일',navHow:'주문 방법',order:'주문',loginA:'거래처 ',loginB:'로그인',logout:'로그아웃',eyebrow:n=>`2026년 12월 · ${n}개 스타일`,title1:'시그니처 컬렉션',title2:'매장에 걸 모든 스타일.',intro:'시그니처의 모든 스타일과 색상을 한곳에서 보세요. 누구나 둘러볼 수 있고, 승인된 거래처는 로그인하면 도매가 확인과 주문 요청이 가능합니다.',saleTag:'거래처 세일 · HD 레이스',saleNow:'지금 $15',searchLabel:'스타일 또는 색상 검색',search:'스타일명 또는 색상 검색',length:'기장',short:'숏',medium:'어깨',long:'롱',texture:'텍스처',straight:'스트레이트',wave:'웨이브',curl:'컬',sortBy:'정렬',sorts:['추천순','신상품순','이름순','가격 낮은순','가격 높은순'],clear:'필터 초기화',
   types:{ALL:'전체',LACE_FRONT:'레이스 프런트',EVERYDAY:'데일리 가발',HALF_WIG:'하프 위그',PONYTAIL:'포니테일',CROCHET:'크로셰 · 붙임머리'},
   result:(n,t)=>`<b>${n}</b>개 스타일 · ${t}`,emptyT:'조건에 맞는 스타일이 없습니다.',emptyP:'기장이나 텍스처를 바꾸거나 필터를 초기화해 보세요.',
   lens:{SHORT:'숏',MEDIUM:'어깨 기장',LONG:'롱'},texs:{STRAIGHT:'스트레이트',WAVE:'웨이브',CURL:'컬'},
@@ -593,5 +595,6 @@ window.addEventListener('hashchange',()=>{readHash();render()});
 setView(ls.get(VIEW_KEY)==='1');readHash();applyLang();
 })();
 </script>
+<script>(()=>{if(location.hash==='#login'){const go=()=>{const b=document.getElementById('authBtn');if(b&&b.getAttribute('aria-pressed')!=='true')b.click();history.replaceState(null,'',location.pathname)};if(document.readyState==='complete')setTimeout(go,300);else addEventListener('load',()=>setTimeout(go,300))}})()</script>
 </body>
 </html>
