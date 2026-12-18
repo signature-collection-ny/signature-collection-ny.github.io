@@ -240,5 +240,5 @@ html body:not(.home) .mbest-meta em{font-size:12px;letter-spacing:.08em}
   .head .nav{gap:28px}
   .head .nav a{font:600 15px/1.2 var(--sans)!important;letter-spacing:.02em!important;text-transform:none}
   .head .tbtn{height:44px;font-size:13px;letter-spacing:.08em}
-  .head .langs button{height:44px;font-size:14px}
+  .head .langs button{height:44px;width:auto;min-width:48px;padding:0 12px;white-space:nowrap;font-size:14px}
 }
