@@ -338,7 +338,7 @@ html[lang=ko] .lab,html[lang=ko] .types button,html[lang=ko] .tbtn,html[lang=ko]
 <main>
   <section class="wrap lead" aria-labelledby="pageTitle">
     <div>
-      <p class="lab" id="eyebrow">December 2026 · 62 styles</p>
+      <p class="lab" id="eyebrow">December 2026 · 63 styles</p>
       <h1 id="pageTitle"><span data-i="title1">The Collection</span> <em data-i="title2">for your shelves.</em></h1>
       <p data-i="intro">Every Signature style and color in one place. Browse freely; approved vendors log in to see wholesale prices and send an order request.</p>
     </div>
@@ -453,7 +453,7 @@ const LOGIN_DAYS=30;const loggedIn=()=>{if(ss.get(VENDOR_SESSION_KEY)==='1')retu
 const rememberLogin=()=>{ss.set(VENDOR_SESSION_KEY,'1');ls.set(VENDOR_SESSION_KEY,String(Date.now()+LOGIN_DAYS*864e5))};
 const forgetLogin=()=>{ss.del(VENDOR_SESSION_KEY);try{localStorage.removeItem(VENDOR_SESSION_KEY)}catch{}};
 
-function tone(v){v=v.toUpperCase();if(v.includes('HONEY'))return'#a86f32';if(v.includes('CHOCOLATE'))return'#3b2418';if(v.includes('ESPRESSO'))return'#2a1a14';if(v.includes('GREEN'))return'#315844';if(v.includes('ASHLEY'))return'#d7c2a1';if(v.includes('BLONDE')||v==='60'||v.includes('613'))return'#e6d29a';if(v.includes('CINNAMON'))return'#7a3e22';if(v.includes('NATURAL BROWN')||v.includes('MOCHA'))return'#4a2f22';if(v.includes('NATURAL DARK'))return'#1d1714';if(v.includes('CARAMEL')||v.includes('27'))return'#b97831';if(v.includes('HAZEL')||v.includes('30'))return'#8b4d2d';if(v.includes('COPPER')||v.includes('707')||v.includes('710'))return'#9f4427';if(v.includes('BURG')||v.includes('WINE')||v.includes('99J')||v.includes('RED')||v.includes('6001'))return'#6f1425';if(v.includes('280')||v.includes('51')||v==='1010')return'#80756d';if(v.includes('4'))return'#4a2a1e';if(v.includes('3'))return'#593622';if(v.includes('2'))return'#2b1c18';if(v.includes('1B'))return'#171414';if(v==='1')return'#080808';return'#493126'}
+function tone(v){v=v.toUpperCase();if(v.includes('HONEY'))return'#a86f32';if(v.includes('CHOCOLATE'))return'#3b2418';if(v.includes('ESPRESSO'))return'#2a1a14';if(v.includes('GREEN'))return'#315844';if(v.includes('ASHLEY'))return'#d7c2a1';if(v.includes('BLONDE')||v==='60'||v.includes('613'))return'#e6d29a';if(v.includes('CINNAMON'))return'#7a3e22';if(v.includes('GOLDEN'))return'#b8873f';if(v.includes('NATURAL BROWN')||v.includes('MOCHA'))return'#4a2f22';if(v.includes('NATURAL DARK'))return'#1d1714';if(v.includes('CARAMEL')||v.includes('27'))return'#b97831';if(v.includes('HAZEL')||v.includes('30'))return'#8b4d2d';if(v.includes('COPPER')||v.includes('707')||v.includes('710'))return'#9f4427';if(v.includes('BURG')||v.includes('WINE')||v.includes('99J')||v.includes('RED')||v.includes('6001'))return'#6f1425';if(v.includes('280')||v.includes('51')||v==='1010')return'#80756d';if(v.includes('4'))return'#4a2a1e';if(v.includes('3'))return'#593622';if(v.includes('2'))return'#2b1c18';if(v.includes('1B'))return'#171414';if(v==='1')return'#080808';return'#493126'}
 function hair(code){const parts=code.toUpperCase().split('/').map(tone);if(parts.length===1)return parts[0];if(/^(T|HCT|TP|2T)/.test(code.toUpperCase()))return`linear-gradient(180deg,${parts[0]} 0 35%,${parts[1]} 68%${parts[2]?`,${parts[2]} 100%`:''})`;return`linear-gradient(90deg,${parts.map((c,i)=>`${c} ${i/(parts.length-1)*100}%`).join(',')})`}
 
 /* ---------- catalog ---------- */
