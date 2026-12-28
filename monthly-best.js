@@ -5,9 +5,9 @@
      img는 cards/ 폴더의 사진 파일명
    ============================================================ */
 const MONTHLY_BEST = {
-  month: { en: 'December 2026', ko: '2026년 12월' },
+  month: { en: 'January 2027', ko: '2027년 1월' },
   items: [
-    { name: 'ROSE',            img: 'cards/10-rose-approved.jpg',            en: 'Long loose wave, 13x6 lace. The lace front look leading online sales', ko: '롱 루즈 웨이브 · 13x6 레이스. 온라인 판매 1위 레이스 프런트와 같은 스타일' },
+    { name: 'LUXE',            img: 'cards/63-luxe-v3.jpg',                  en: 'Long layered body wave, glueless HD lace. New for 2027', ko: '롱 레이어드 바디웨이브 · 글루리스 HD 레이스. 2027 신상품' },
     { name: 'LONG SPIRIT 26"', img: 'cards/41-long-spirit-26in-approved.jpg', en: '26-inch silky straight, glueless 13x6 lace', ko: '26인치 실키 스트레이트 · 글루리스 13x6 레이스' },
     { name: 'NEW FARRAH-2',    img: 'cards/12-new-farrah-2-approved.jpg',    en: 'Long layered body wave, 13x4 lace', ko: '롱 레이어드 바디 웨이브 · 13x4 레이스' },
     { name: 'TRACK',           img: 'cards/40-track-approved.jpg',           en: 'Long tight curl, glueless ear-to-ear lace', ko: '롱 타이트 컬 · 글루리스 귀 끝까지 레이스' },
@@ -17,8 +17,8 @@ const MONTHLY_BEST = {
 
 (function () {
   const T = {
-    en: { eyebrow: 'Monthly Best', title: 'This month’s picks', note: 'Matched to what is selling online this December: 13x6 body waves, long straight lace, 13x4 waves, glueless curls and half wigs.', view: 'VIEW', all: 'SEE ALL STYLES' },
-    ko: { eyebrow: '이달의 베스트', title: '이달의 추천 스타일', note: '12월 온라인 판매 흐름에 맞춰 골랐습니다: 13x6 바디 웨이브, 롱 스트레이트, 13x4 웨이브, 글루리스 컬, 하프 위그.', view: '보기', all: '전체 스타일 보기' }
+    en: { eyebrow: 'Monthly Best', title: 'This month’s picks', note: 'Our picks to open 2027: a glueless HD lace body wave, long straight lace, 13x4 waves, glueless curls and a half wig.', view: 'VIEW', all: 'SEE ALL STYLES' },
+    ko: { eyebrow: '이달의 베스트', title: '이달의 추천 스타일', note: '2027년을 여는 추천 스타일: 글루리스 HD 바디웨이브, 롱 스트레이트, 13x4 웨이브, 글루리스 컬, 하프 위그.', view: '보기', all: '전체 스타일 보기' }
   };
 
   const css = `

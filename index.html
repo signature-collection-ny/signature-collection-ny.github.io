@@ -42,7 +42,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap">
   <link rel="icon" href="signature-emblem.png">
-  <link rel="preload" as="image" href="cards/07-naomi-3-approved.jpg">
+  <link rel="preload" as="image" href="cards/63-luxe-v3.jpg">
   <link rel="stylesheet" href="site.css?v=20261218b">
   <style>
     /* ---------- Home only ---------- */
@@ -119,25 +119,15 @@
       .ds .mbest-all a{display:inline-flex;padding:0 32px}
     }
 
-    /* New arrival */
-    .newin-grid{display:grid;gap:32px}
-    .newin-photo{position:relative;display:block;background:var(--photo)}
-    .newin-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top}
-    .tag{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--ivory);padding:8px 12px;font:600 14px/1 var(--sans);letter-spacing:.06em}
-    .newin h2{font-size:56px;line-height:1}
-    .newin h2 em{font-size:28px;line-height:1.2;margin-top:8px}
-    .newin .lede{margin:24px 0}
-    .specs{margin:0 0 32px;padding:0;list-style:none;border-top:1px solid var(--ink)}
-    .specs li{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-    .specs li>span:first-child{font:600 14px/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-    .swatches{display:flex;flex-wrap:wrap;gap:8px 16px}
-    .swatches span{display:inline-flex;align-items:center;gap:8px;font-weight:600}
-    .swatches i{width:24px;height:24px;border-radius:50%;border:1px solid var(--line)}
-    @media(min-width:1024px){
-      .newin-grid{grid-template-columns:5fr 6fr;gap:80px;align-items:center}
-      .newin h2{font-size:96px}
-      .newin h2 em{font-size:36px}
-    }
+    /* New for 2027 */
+    .new27{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 16px}
+    .new27 a{display:block;text-decoration:none}
+    .nimg{position:relative;display:block;background:var(--photo);margin-bottom:12px}
+    .nimg img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top}
+    .tag{position:absolute;left:8px;top:8px;background:var(--ink);color:var(--ivory);padding:6px 10px;font:600 13px/1 var(--sans);letter-spacing:.06em}
+    .new27 b{display:block;padding-top:12px;border-top:1px solid var(--ink);font:600 18px/1.3 var(--sans);letter-spacing:.02em}
+    .new27 small{display:block;margin-top:4px;font-size:15px;line-height:1.45;color:var(--muted)}
+    @media(min-width:1024px){.new27{grid-template-columns:repeat(4,1fr);gap:24px}.new27 a:hover img{opacity:.9}}
 
     /* Vendor sale */
     .sale{background:var(--ivory)}
@@ -215,8 +205,8 @@
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow" data-i="heroLabel">Wholesale only · New York since 2005</p>
-          <h1 id="hero-title"><span data-i="heroH">Styles that sell at the counter.</span><em data-i="heroEm">Wholesale for beauty supply stores.</em></h1>
-          <p class="lede" data-i="heroP">63 synthetic wig styles in 94 colors: lace fronts, everyday wigs, half wigs and ponytails. Browse everything freely. Approved vendors sign in to see wholesale prices and send an order.</p>
+          <h1 id="hero-title"><span data-i="heroH">New year, new shelf.</span><em data-i="heroEm">The 2027 collection.</em></h1>
+          <p class="lede" data-i="heroP">Start 2027 with 63 synthetic wig styles in 94 colors: lace fronts, everyday wigs, half wigs and ponytails. Browse everything freely. Approved vendors sign in to see wholesale prices and send an order.</p>
           <div class="btns">
             <a class="b b-ink" href="signature-catalog-vendor.html" data-i="heroCta">View the collection</a>
             <a class="b b-line" href="tel:+17187865516"><span data-i="heroCall">Call</span>&nbsp;718-786-5516</a>
@@ -226,8 +216,8 @@
           </div>
         </div>
         <figure class="hero-photo">
-          <a href="signature-catalog-vendor.html#item=NAOMI-3"><img src="cards/07-naomi-3-approved.jpg" alt="NAOMI-3 extra-long defined curl wig in burgundy" width="900" height="1200"></a>
-          <figcaption><b>NAOMI-3</b><a href="signature-catalog-vendor.html#item=NAOMI-3" data-i="heroShown">See colors →</a></figcaption>
+          <a href="signature-catalog-vendor.html#item=LUXE"><img src="cards/63-luxe-v3.jpg" alt="LUXE long layered body wave wig, Queen Collection" width="900" height="1200"></a>
+          <figcaption><b><span data-i="heroNewTag">New</span> · LUXE</b><a href="signature-catalog-vendor.html#item=LUXE" data-i="heroShown">See colors →</a></figcaption>
         </figure>
       </div>
     </section>
@@ -250,23 +240,13 @@
 
     <section id="monthlyBest" class="mbest"></section>
 
-    <section class="sec paper newin" id="new" aria-labelledby="new-title">
-      <div class="wrap newin-grid">
-        <a class="newin-photo" href="signature-catalog-vendor.html#item=LUXE"><span class="tag" data-i="newTag">NEW</span><img src="cards/63-luxe-v3.jpg" alt="LUXE long layered body wave wig, Queen Collection" loading="lazy" width="900" height="1200"></a>
-        <div>
-          <p class="eyebrow" data-i="newLabel">New arrival · Queen Collection</p>
-          <h2 id="new-title">LUXE<em data-i="newEm">Long body wave, glueless HD lace.</em></h2>
-          <p class="lede" data-i="newLede">Long layered body waves with soft curled ends, on glueless HD lace with our new part. 100% premium fiber, heat safe to 350–400°F.</p>
-          <ul class="specs">
-            <li><span data-i="newLen">Length</span><span data-i="newLenV">Long · center part</span></li>
-            <li><span data-i="newPart">Lace</span><span data-i="newPartV">Glueless · HD lace · new part</span></li>
-            <li><span data-i="newColors">Colors</span><span class="swatches"><span><i style="background:#1d1714"></i>Natural Dark</span><span><i style="background:#4a2f22"></i>Natural Brown</span><span><i style="background:#7a3e22"></i>Cinnamon Brown</span><span><i style="background:#2a1a14"></i>Espresso Brown</span><span><i style="background:#b97831"></i>Caramel Brown</span><span><i style="background:#6f1425"></i>Wine Red</span><span><i style="background:#b8873f"></i>Golden Brown</span></span></li>
-          </ul>
-          <div class="btns">
-            <a class="b b-ink" href="signature-catalog-vendor.html#item=LUXE" data-i="newCta">View &amp; order LUXE</a>
-            <a class="b b-line" href="sms:+16463399472" data-i="newAsk">Text us for the price</a>
-          </div>
+    <section class="sec paper" id="new" aria-labelledby="new-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><p class="eyebrow" data-i="newLabel">New for 2027</p><h2 id="new-title" data-i="newTitle">Just added to the line</h2></div>
+          <p data-i="newP">The newest Signature styles, ready for your spring shelves. Tap a style to see every color.</p>
         </div>
+        <ul class="new27"><li><a href="signature-catalog-vendor.html#item=ZARA"><span class="nimg"><span class="tag" data-i="newTag">NEW</span><img src="cards/62-zara-approved.jpg" alt="" loading="lazy" width="900" height="1200"></span><b>ZARA</b><small data-i="nz">Long water-wave curl · One Part Y-zone</small></a></li><li><a href="signature-catalog-vendor.html#item=STRAIGHT%2040%22"><span class="nimg"><span class="tag" data-i="newTag">NEW</span><img src="cards/61-queen-straight-40in-approved.jpg" alt="" loading="lazy" width="900" height="1200"></span><b>STRAIGHT 40&quot;</b><small data-i="ns">40-inch silky straight · Queen Collection</small></a></li><li><a href="signature-catalog-vendor.html#item=WHW-4"><span class="nimg"><span class="tag" data-i="newTag">NEW</span><img src="cards/54-whw-4-approved.jpg" alt="" loading="lazy" width="900" height="1200"></span><b>WHW-4</b><small data-i="nh">Long spiral curl · half wig</small></a></li><li><a href="signature-catalog-vendor.html#item=WDS-2"><span class="nimg"><span class="tag" data-i="newTag">NEW</span><img src="cards/56-wds-2-approved.jpg" alt="" loading="lazy" width="900" height="1200"></span><b>WDS-2</b><small data-i="np">Long silky straight · drawstring ponytail</small></a></li></ul>
       </div>
     </section>
 
@@ -293,17 +273,17 @@
     <section class="sec" id="trends" aria-labelledby="trends-title">
       <div class="wrap">
         <div class="sec-head">
-          <div><p class="eyebrow" data-i="trLabel">Season report · December 2026</p><h2 id="trends-title" data-i="trTitle">What your customers will ask for</h2></div>
-          <p data-i="trP">Five looks leading fall–winter 2026, and the Signature styles that answer each one.</p>
+          <div><p class="eyebrow" data-i="trLabel">2027 trend report</p><h2 id="trends-title" data-i="trTitle">What your customers will ask for in 2027</h2></div>
+          <p data-i="trP">Five looks leading wigs and salons going into 2027, and the Signature styles that answer each one.</p>
         </div>
         <ol class="trends">
-          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=ASSIST"><img src="cards/42-assist-approved.jpg" alt="ASSIST" loading="lazy" width="900" height="1200"></a><div><h3><small>01</small><span data-i="t1h">The bixie and short pixie</span></h3><p data-i="t1p">Half bob, half pixie. The short cut the fashion press named the look of 2026.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=LEMON">LEMON</a><a href="signature-catalog-vendor.html#item=COCOA">COCOA</a><a href="signature-catalog-vendor.html#item=BABY">BABY</a><a href="signature-catalog-vendor.html#item=ASSIST">ASSIST</a><a href="signature-catalog-vendor.html#item=JUMP">JUMP</a></div></li>
-          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=DESIGN%20C"><img src="cards/23-design-c-approved.jpg" alt="DESIGN C" loading="lazy" width="900" height="1200"></a><div><h3><small>02</small><span data-i="t2h">The sleek bob</span></h3><p data-i="t2p">Blunt, glossy and chin-to-shoulder. French and soft bobs top this winter’s cut lists.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=DESIGN%20A">DESIGN A</a><a href="signature-catalog-vendor.html#item=DESIGN%20C">DESIGN C</a><a href="signature-catalog-vendor.html#item=AWARD">AWARD</a><a href="signature-catalog-vendor.html#item=TOMORROW">TOMORROW</a><a href="signature-catalog-vendor.html#item=NEW%20GAYO%201">NEW GAYO 1</a></div></li>
-          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=GALAXY%201"><img src="cards/39-galaxy-1-approved.jpg" alt="GALAXY 1" loading="lazy" width="900" height="1200"></a><div><h3><small>03</small><span data-i="t3h">Big-volume curls</span></h3><p data-i="t3p">’90s-style volume is back as the most-requested salon look. Full, rounded curls sell it.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=GALAXY%201">GALAXY 1</a><a href="signature-catalog-vendor.html#item=QUEEN">QUEEN</a><a href="signature-catalog-vendor.html#item=KAKAO-1">KAKAO-1</a><a href="signature-catalog-vendor.html#item=NAOMI-6">NAOMI-6</a><a href="signature-catalog-vendor.html#item=CLICK-2">CLICK-2</a></div></li>
-          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=WDS-2"><img src="cards/56-wds-2-approved.jpg" alt="WDS-2" loading="lazy" width="900" height="1200"></a><div><h3><small>04</small><span data-i="t4h">The holiday ponytail</span></h3><p data-i="t4p">Sleek low ponies and bubble ponies for party season. New drawstring ponytails, in six textures.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=WDS-1">WDS-1</a><a href="signature-catalog-vendor.html#item=WDS-2">WDS-2</a><a href="signature-catalog-vendor.html#item=WDS-3">WDS-3</a><a href="signature-catalog-vendor.html#item=WDS-4">WDS-4</a><a href="signature-catalog-vendor.html#item=WDS-5">WDS-5</a><a href="signature-catalog-vendor.html#item=WDS-6">WDS-6</a></div></li>
-          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=JENNY"><img src="cards/19-jenny-approved.jpg" alt="JENNY" loading="lazy" width="900" height="1200"></a><div><h3><small>05</small><span data-i="t5h">Warm color over jet black</span></h3><p data-i="t5p">Chocolate, copper and burgundy are this fall’s leading shades on deeper skin tones.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=JENNY">JENNY</a><a href="signature-catalog-vendor.html#item=JANE">JANE</a><a href="signature-catalog-vendor.html#item=SELENA">SELENA</a><a href="signature-catalog-vendor.html#item=DESIGN%20A">DESIGN A</a><a href="signature-catalog-vendor.html#item=WHW-1">WHW-1</a></div></li>
+          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=ESSENSE"><img src="cards/46-essense-approved.jpg" alt="" loading="lazy" width="900" height="1200"></a><div><h3><small>01</small><span data-i="t1h">Glueless, wear-and-go lace</span></h3><p data-i="t1p">The biggest shift in wigs: no glue, quick to put on, easy on the scalp.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=LUXE">LUXE</a><a href="signature-catalog-vendor.html#item=STRAIGHT%2040%22">STRAIGHT 40&quot;</a><a href="signature-catalog-vendor.html#item=ESSENSE">ESSENSE</a><a href="signature-catalog-vendor.html#item=LONG%20SPIRIT%2026%22">LONG SPIRIT 26&quot;</a><a href="signature-catalog-vendor.html#item=JANE">JANE</a></div></li>
+          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=TOMORROW"><img src="cards/14-tomorrow-approved.jpg" alt="" loading="lazy" width="900" height="1200"></a><div><h3><small>02</small><span data-i="t2h">The soft bob</span></h3><p data-i="t2p">Softer bobs from the chin to the collarbone replace sharp, structured cuts.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=TOMORROW">TOMORROW</a><a href="signature-catalog-vendor.html#item=NEW%20GAYO%203">NEW GAYO 3</a><a href="signature-catalog-vendor.html#item=DESIGN%20C">DESIGN C</a><a href="signature-catalog-vendor.html#item=NEW%20GAYO%201">NEW GAYO 1</a><a href="signature-catalog-vendor.html#item=AWARD">AWARD</a></div></li>
+          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=NEW%20FARRAH-2"><img src="cards/12-new-farrah-2-approved.jpg" alt="" loading="lazy" width="900" height="1200"></a><div><h3><small>03</small><span data-i="t3h">Long layers with bouncy volume</span></h3><p data-i="t3p">Face-framing layers and blowout volume instead of flat, poker-straight lengths.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=LUXE">LUXE</a><a href="signature-catalog-vendor.html#item=NEW%20FARRAH-2">NEW FARRAH-2</a><a href="signature-catalog-vendor.html#item=ESSENSE">ESSENSE</a><a href="signature-catalog-vendor.html#item=N.SABRINA">N.SABRINA</a><a href="signature-catalog-vendor.html#item=ISABEL">ISABEL</a></div></li>
+          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=STRAIGHT%2040%22"><img src="cards/61-queen-straight-40in-approved.jpg" alt="" loading="lazy" width="900" height="1200"></a><div><h3><small>04</small><span data-i="t4h">Cashmere and chocolate brown</span></h3><p data-i="t4p">Rich, glossy one-tone browns take over from high-contrast highlights.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=STRAIGHT%2040%22">STRAIGHT 40&quot;</a><a href="signature-catalog-vendor.html#item=LUXE">LUXE</a><a href="signature-catalog-vendor.html#item=ESSENSE">ESSENSE</a></div></li>
+          <li class="trend"><a class="ph" href="signature-catalog-vendor.html#item=JENNY"><img src="cards/19-jenny-approved.jpg" alt="" loading="lazy" width="900" height="1200"></a><div><h3><small>05</small><span data-i="t5h">Wine and burgundy red</span></h3><p data-i="t5p">Merlot and berry tones are the red of 2027, in place of copper.</p></div><div class="picks"><a href="signature-catalog-vendor.html#item=JENNY">JENNY</a><a href="signature-catalog-vendor.html#item=LUXE">LUXE</a><a href="signature-catalog-vendor.html#item=ESSENSE">ESSENSE</a><a href="signature-catalog-vendor.html#item=GALAXY%201">GALAXY 1</a><a href="signature-catalog-vendor.html#item=DESIGN%20A">DESIGN A</a></div></li>
         </ol>
-        <p class="trend-note" data-i="trNote">Based on fall–winter 2026 fashion and salon press. Updated monthly.</p>
+        <p class="trend-note" data-i="trNote">Based on the latest wig-market and salon trend reports for 2027 (The Wig Depot, Tillstyle, Who What Wear, The Zoe Report), December 2026.</p>
       </div>
     </section>
 
@@ -345,25 +325,25 @@
 
   <nav class="callbar" aria-label="Contact"><a href="tel:+17187865516"><b data-i="callLab">Call</b> 718-786-5516</a><a href="sms:+16463399472"><b data-i="textLab">Text</b> 646-339-9472</a></nav>
 
-  <script src="monthly-best.js"></script>
+  <script src="monthly-best.js?v=20261228b"></script>
   <script>
     const COPY={
       en:{barTag:'VENDOR SALE',bar:'GALAXY 3 &amp; CLICK-2, now $15 →',navCatalog:'Catalog',navBestLong:'Monthly',navBest:'Best',navSale:'Sale',navOrder:'How to order',login:'Vendor login',
-        heroLabel:'Wholesale only · New York since 2005',heroH:'Styles that sell at the counter.',heroEm:'Wholesale for beauty supply stores.',heroP:'63 synthetic wig styles in 94 colors: lace fronts, everyday wigs, half wigs and ponytails. Browse everything freely. Approved vendors sign in to see wholesale prices and send an order.',heroCta:'View the collection',heroCall:'Call',heroNew:'New store? Open an account →',heroShown:'See colors →',
+        heroLabel:'Wholesale only · New York since 2005',heroH:'New year, new shelf.',heroEm:'The 2027 collection.',heroP:'Start 2027 with 63 synthetic wig styles in 94 colors: lace fronts, everyday wigs, half wigs and ponytails. Browse everything freely. Approved vendors sign in to see wholesale prices and send an order.',heroCta:'View the collection',heroCall:'Call',heroNew:'New store? Open an account →',heroShown:'See colors →',
         typesLabel:'Shop by type',typesTitle:'What are you restocking?',typesP:'Tap a type to see every style and color in it.',tLace:'Lace front wigs',tLaceS:'HD, 13x4, 13x6 · glueless',tEvery:'Everyday wigs',tEveryS:'Bobs, pixies, short curls',tHalf:'Half wigs',tHalfS:'Clip in, leave-out styles',tPony:'Ponytails',tPonyS:'Drawstring, six textures',tCro:'Crochet &amp; add-on',tCroS:'Braiding and add-on hair',
-        newTag:'NEW',newLabel:'New arrival · Queen Collection',newEm:'Long body wave, glueless HD lace.',newLede:'Long layered body waves with soft curled ends, on glueless HD lace with our new part. 100% premium fiber, heat safe to 350–400°F.',newLen:'Length',newLenV:'Long · center part',newPart:'Lace',newPartV:'Glueless · HD lace · new part',newColors:'Colors',newCta:'View &amp; order LUXE',newAsk:'Text us for the price',
+        newTag:'NEW',newLabel:'New for 2027',newEm:'Long body wave, glueless HD lace.',newLede:'Long layered body waves with soft curled ends, on glueless HD lace with our new part. 100% premium fiber, heat safe to 350–400°F.',newLen:'Length',newLenV:'Long · center part',newPart:'Lace',newPartV:'Glueless · HD lace · new part',newColors:'Colors',newCta:'View &amp; order LUXE',newAsk:'Text us for the price',
         saleLabel:'Vendor sale · HD lace',saleTitle:'Two styles,',saleEm:'now $15.',saleCta:'See the sale',
-        trLabel:'Season report · December 2026',trTitle:'What your customers will ask for',trP:'Five looks leading fall–winter 2026, and the Signature styles that answer each one.',t1h:'The bixie and short pixie',t1p:'Half bob, half pixie. The short cut the fashion press named the look of 2026.',t2h:'The sleek bob',t2p:'Blunt, glossy and chin-to-shoulder. French and soft bobs top this winter’s cut lists.',t3h:'Big-volume curls',t3p:'’90s-style volume is back as the most-requested salon look. Full, rounded curls sell it.',t4h:'The holiday ponytail',t4p:'Sleek low ponies and bubble ponies for party season. New drawstring ponytails, in six textures.',t5h:'Warm color over jet black',t5p:'Chocolate, copper and burgundy are this fall’s leading shades on deeper skin tones.',trNote:'Based on fall–winter 2026 fashion and salon press. Updated monthly.',
+        trLabel:'2027 trend report',trTitle:'What your customers will ask for in 2027',trP:'Five looks leading wigs and salons going into 2027, and the Signature styles that answer each one.',t1h:'Glueless, wear-and-go lace',t1p:'The biggest shift in wigs: no glue, quick to put on, easy on the scalp.',t2h:'The soft bob',t2p:'Softer bobs from the chin to the collarbone replace sharp, structured cuts.',t3h:'Long layers with bouncy volume',t3p:'Face-framing layers and blowout volume instead of flat, poker-straight lengths.',t4h:'Cashmere and chocolate brown',t4p:'Rich, glossy one-tone browns take over from high-contrast highlights.',t5h:'Wine and burgundy red',t5p:'Merlot and berry tones are the red of 2027, in place of copper.',trNote:'Based on the latest wig-market and salon trend reports for 2027 (The Wig Depot, Tillstyle, Who What Wear, The Zoe Report), December 2026.',
         ordLabel:'For beauty supply stores',ordTitle:'How ordering works',ordP:'Already a Signature account? Use your vendor code. New store? Send us a short note and we will set you up.',s1:'Browse the collection',s1p:'Every style, length and color is open to view. No login needed.',s2:'Sign in for prices',s2p:'Enter your business name and vendor code to see wholesale prices.',s3:'Send your order',s3p:'Add styles and colors to your order. We confirm stock and colors by email before shipping.',ordCta:'Open the catalog',ordNew:'New vendor inquiry',ordMore:'Wholesale account details →',
-        cEm:'New York, since 2005.',cCall:'Call',cCallS:'Office line for orders and stock',cText:'Text',cTextS:'Quick questions and photos',cMail:'Email',cMailS:'Orders, stock and color confirmation',cVisit:'Office',cIgS:'New styles and catalog updates',cBase:'WHOLESALE ONLY · NEW YORK SINCE 2005',callLab:'Call',textLab:'Text'},
+        cEm:'New York, since 2005.',cCall:'Call',cCallS:'Office line for orders and stock',cText:'Text',cTextS:'Quick questions and photos',cMail:'Email',cMailS:'Orders, stock and color confirmation',cVisit:'Office',cIgS:'New styles and catalog updates',cBase:'WHOLESALE ONLY · NEW YORK SINCE 2005',callLab:'Call',textLab:'Text',heroNewTag:'New',newTitle:'Just added to the line',newP:'The newest Signature styles, ready for your spring shelves. Tap a style to see every color.',nz:'Long water-wave curl · One Part Y-zone',ns:'40-inch silky straight · Queen Collection',nh:'Long spiral curl · half wig',np:'Long silky straight · drawstring ponytail'},
       ko:{barTag:'거래처 세일',bar:'GALAXY 3 · CLICK-2 지금 $15 →',navCatalog:'카탈로그',navBestLong:'이달의',navBest:'베스트',navSale:'세일',navOrder:'주문 방법',login:'거래처 로그인',
-        heroLabel:'도매 전용 · 뉴욕 2005년 설립',heroH:'매장에서 잘 팔리는 스타일.',heroEm:'뷰티서플라이 전용 도매.',heroP:'94가지 색상의 인조모 위그 63개 스타일: 레이스 프런트, 데일리 위그, 하프 위그, 포니테일. 누구나 둘러볼 수 있고, 승인된 거래처는 로그인 후 도매가를 확인하고 주문을 보낼 수 있습니다.',heroCta:'컬렉션 보기',heroCall:'전화',heroNew:'신규 매장이신가요? 거래 시작하기 →',heroShown:'색상 보기 →',
+        heroLabel:'도매 전용 · 뉴욕 2005년 설립',heroH:'새해, 새 진열대.',heroEm:'2027 컬렉션.',heroP:'63개 인조모 위그 스타일, 94가지 색상으로 2027년을 시작하세요: 레이스 프런트, 데일리 위그, 하프 위그, 포니테일. 누구나 둘러볼 수 있고, 승인된 거래처는 로그인 후 도매가를 확인하고 주문을 보낼 수 있습니다.',heroCta:'컬렉션 보기',heroCall:'전화',heroNew:'신규 매장이신가요? 거래 시작하기 →',heroShown:'색상 보기 →',
         typesLabel:'종류별로 보기',typesTitle:'어떤 제품을 채우시나요?',typesP:'종류를 누르면 그 안의 모든 스타일과 색상이 보입니다.',tLace:'레이스 프런트',tLaceS:'HD · 13x4 · 13x6 · 글루리스',tEvery:'데일리 위그',tEveryS:'보브 · 픽시 · 숏 컬',tHalf:'하프 위그',tHalfS:'클립 · 리브아웃 스타일',tPony:'포니테일',tPonyS:'드로스트링 · 6가지 텍스처',tCro:'크로셰 · 붙임머리',tCroS:'브레이딩 · 붙임머리',
-        newTag:'신상품',newLabel:'신상품 · 퀸 컬렉션',newEm:'롱 바디웨이브, 글루리스 HD 레이스.',newLede:'끝이 부드럽게 말리는 롱 레이어드 바디웨이브. 글루리스 HD 레이스에 뉴 파트 적용. 100% 프리미엄 파이버, 350–400°F 열 사용 가능.',newLen:'기장',newLenV:'롱 · 가운데 가르마',newPart:'레이스',newPartV:'글루리스 · HD 레이스 · 뉴 파트',newColors:'색상',newCta:'LUXE 보기 · 주문',newAsk:'문자로 가격 문의',
+        newTag:'신상',newLabel:'2027 신상품',newEm:'롱 바디웨이브, 글루리스 HD 레이스.',newLede:'끝이 부드럽게 말리는 롱 레이어드 바디웨이브. 글루리스 HD 레이스에 뉴 파트 적용. 100% 프리미엄 파이버, 350–400°F 열 사용 가능.',newLen:'기장',newLenV:'롱 · 가운데 가르마',newPart:'레이스',newPartV:'글루리스 · HD 레이스 · 뉴 파트',newColors:'색상',newCta:'LUXE 보기 · 주문',newAsk:'문자로 가격 문의',
         saleLabel:'거래처 세일 · HD 레이스',saleTitle:'두 가지 스타일,',saleEm:'지금 $15.',saleCta:'세일 보기',
-        trLabel:'시즌 리포트 · 2026년 12월',trTitle:'이번 시즌, 손님이 찾을 스타일',trP:'2026 가을·겨울을 이끄는 다섯 가지 룩과, 각각에 맞는 시그니처 스타일입니다.',t1h:'빅시 · 숏 픽시',t1p:'보브와 픽시의 중간. 패션 매체가 2026년의 룩으로 꼽은 숏컷입니다.',t2h:'슬릭 보브',t2p:'일자로 떨어지는 윤기 있는 보브. 올겨울 커트 트렌드 상위권입니다.',t3h:'볼륨 컬',t3p:'90년대식 풍성한 볼륨이 미용실에서 가장 많이 찾는 룩으로 돌아왔습니다.',t4h:'연말 포니테일',t4p:'파티 시즌의 슬릭 로우 포니와 버블 포니. 신제품 드로스트링 포니테일 6종.',t5h:'블랙 대신 따뜻한 컬러',t5p:'초콜릿 브라운, 코퍼, 버건디가 올가을 가장 주목받는 컬러입니다.',trNote:'2026 가을·겨울 패션·헤어 매체 기준. 매달 업데이트합니다.',
+        trLabel:'2027 트렌드 리포트',trTitle:'2027년, 손님이 찾을 스타일',trP:'2027년을 앞두고 가발 시장과 미용실에서 가장 뜨는 다섯 가지 룩과, 각각에 맞는 시그니처 스타일입니다.',t1h:'글루리스 · 쓰고 바로 외출',t1p:'가발 시장의 가장 큰 변화. 접착제 없이 빨리 쓰고, 두피에도 편합니다.',t2h:'소프트 보브',t2p:'날카로운 보브 대신 턱~쇄골 길이의 부드러운 보브가 뜹니다.',t3h:'볼륨 있는 긴 레이어',t3p:'일자로 납작한 머리 대신 얼굴선 레이어와 블로우아웃 볼륨.',t4h:'캐시미어 · 초콜릿 브라운',t4p:'강한 하이라이트 대신 윤기 있는 원톤 브라운이 대세입니다.',t5h:'와인 · 버건디 레드',t5p:'코퍼 대신 메를로·베리 톤이 2027년의 레드입니다.',trNote:'최신 가발 시장·헤어 트렌드 리포트 기준 (The Wig Depot, Tillstyle, Who What Wear, The Zoe Report · 2026년 12월).',
         ordLabel:'뷰티서플라이 매장 안내',ordTitle:'주문 방법',ordP:'기존 거래처는 거래처 코드로 로그인하세요. 신규 매장은 간단히 연락 주시면 안내해 드립니다.',s1:'컬렉션 둘러보기',s1p:'모든 스타일·길이·색상을 로그인 없이 볼 수 있습니다.',s2:'로그인 후 가격 확인',s2p:'업체명과 거래처 코드를 입력하면 도매가가 보입니다.',s3:'주문 보내기',s3p:'스타일과 색상을 담아 보내시면, 재고와 색상을 이메일로 확인해 드립니다.',ordCta:'카탈로그 열기',ordNew:'신규 거래처 문의',ordMore:'도매 거래 안내 자세히 →',
-        cEm:'뉴욕, 2005년부터.',cCall:'전화',cCallS:'주문 · 재고 문의 회사 전화',cText:'문자',cTextS:'간단한 문의 · 사진 전송',cMail:'이메일',cMailS:'주문 · 재고 · 색상 확인',cVisit:'오피스',cIgS:'신제품과 카탈로그 소식',cBase:'도매 전용 · 뉴욕 2005년 설립',callLab:'전화',textLab:'문자'}
+        cEm:'뉴욕, 2005년부터.',cCall:'전화',cCallS:'주문 · 재고 문의 회사 전화',cText:'문자',cTextS:'간단한 문의 · 사진 전송',cMail:'이메일',cMailS:'주문 · 재고 · 색상 확인',cVisit:'오피스',cIgS:'신제품과 카탈로그 소식',cBase:'도매 전용 · 뉴욕 2005년 설립',callLab:'전화',textLab:'문자',heroNewTag:'신상',newTitle:'새로 들어온 스타일',newP:'봄 진열대에 바로 올릴 최신 시그니처 스타일입니다. 누르면 모든 색상이 보입니다.',nz:'롱 워터웨이브 컬 · 원 파트 Y존',ns:'40인치 실키 스트레이트 · 퀸 컬렉션',nh:'롱 스파이럴 컬 · 하프 위그',np:'롱 실키 스트레이트 · 드로스트링 포니테일'}
     };
     function setLanguage(lang){
       document.documentElement.lang=lang;
